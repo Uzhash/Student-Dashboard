@@ -1,0 +1,9 @@
+- [ ] Inspect existing Next.js/Tailwind setup
+- [ ] Create Supabase SSR client setup files (src/utils/supabase/client.ts, server.ts)
+- [ ] Update global styles/layout to support dark theme + glassmorphism
+- [ ] Implement shared UI components (Navbar, StatCard, Modal, Dialog)
+- [ ] Implement Dashboard page (/)
+- [ ] Implement Students page (/students) with search + filter + table
+- [ ] Implement Add/Edit student modal with validation
+- [ ] Implement Supabase CRUD actions (load students/departments, insert/update/delete)
+- [ ] Run build/lint and ensure TypeScript passes
